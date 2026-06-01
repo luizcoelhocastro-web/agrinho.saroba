@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho - Educação e Sustentabilidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>AGRINHO 2026</h1>
+        <p>Conectando o Campo e a Cidade para um Futuro Sustentável</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#temas">Temas</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="sobre">
+        <h2>O que é o Agrinho?</h2>
+        <p>
+            O Agrinho é um programa educacional que promove a conscientização sobre
+            cidadania, sustentabilidade, meio ambiente e a importância da integração
+            entre o campo e a cidade.
+        </p>
+
+        <button onclick="mostrarMensagem()">Saiba Mais</button>
+        <p id="mensagem"></p>
+    </section>
+
+    <section id="temas">
+        <h2>Temas Trabalhados</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🌱 Sustentabilidade</h3>
+                <p>Uso consciente dos recursos naturais.</p>
+            </div>
+
+            <div class="card">
+                <h3>🚜 Campo e Cidade</h3>
+                <p>A conexão entre produção rural e vida urbana.</p>
+            </div>
+
+            <div class="card">
+                <h3>♻️ Meio Ambiente</h3>
+                <p>Preservação e cuidado com a natureza.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <p>Projeto Agrinho 2026 | Educação para um futuro melhor</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(to right, #2e7d32, #66bb6a);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+nav{
+    background:#1b5e20;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#c8e6c9;
+}
+
+section{
+    padding:40px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{
+    color:#2e7d32;
+    margin-bottom:15px;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    background:#2e7d32;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}function mostrarMensagem() {
+    document.getElementById("mensagem").innerHTML =
+        "O Agrinho incentiva a educação, a cidadania e a sustentabilidade, mostrando como campo e cidade dependem um do outro!";
+}
